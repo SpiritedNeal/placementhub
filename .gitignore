@@ -1,0 +1,8 @@
+node_modules/
+dist/
+server/placementhub.db
+server/placementhub.db-shm
+server/placementhub.db-wal
+server/uploads/*
+!server/uploads/.gitkeep
+.env
